@@ -5,4 +5,5 @@ header,section{margin:0 0 1.2rem;padding:1rem 1.4rem;border:1px solid light-dark
 h1,h2,h3{line-height:1.2}h1{margin:.15rem 0 .65rem}a{color:light-dark(#006975,#88e0e6)}
 dl{display:flex;flex-wrap:wrap;gap:1.25rem}dt{font-weight:650}dd{margin:0;font-size:1.4rem}
 code{overflow-wrap:anywhere}video{width:100%;max-height:34rem;background:#151b1c}
+article{margin:1.25rem 0 2rem}article h4{margin:0 0 .45rem}details summary{cursor:pointer}
 .failure{font-weight:700;color:light-dark(#a02027,#ffadb0)}
