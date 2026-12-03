@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>렌더링과 배치</title><link rel="stylesheet" href="style.css"></head><body><nav><a href="index.html">Results</a></nav><section><h2>렌더링과 배치</h2>
+<p>렌더링과 배치 패키지가 다이어그램의 도형과 선을 그린다. WASM 패키지는 브라우저에서 실행하는 엔진 바이너리를 제공한다.</p>
+<h2>Source</h2>
+<p>- packages/layout</p>
+<p>- packages/render</p>
+<p>- packages/wasm</p>
+<p>- crates</p>
+<h2>Package manifests</h2>
+<p>- Package @ml/layout</p>
+<p>  - Export @ml/layout</p>
+<p>  - Dependency @ml/base</p>
+<p>  - Dependency @ml/wasm</p>
+<p>  - Dependency @openedges/elk-layout</p>
+<p>- Package @ml/render</p>
+<p>  - Export @ml/render</p>
+<p>  - Dependency @ml/base</p>
+<p>  - Dependency @ml/design</p>
+<p>  - Dependency @ml/highlight</p>
+<p>  - Dependency @ml/layout</p>
+<p>  - Dependency @ml/wasm</p>
+<p>- Package @ml/wasm</p>
+<p>  - Export @ml/wasm</p>
+<h2>User scenarios</h2></section></body></html>

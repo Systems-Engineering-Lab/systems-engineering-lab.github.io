@@ -1,0 +1,15 @@
+{
+  "runId": "47218482291",
+  "runNumber": 50,
+  "attempt": 1,
+  "commit": "062ec1a5a18f956ffc1dd25a92301bfdfdb5edf3",
+  "repository": "Systems-Engineering-Lab/selab-lite",
+  "state": "Failed",
+  "hasResults": true,
+  "expected": 77,
+  "unexpected": 15,
+  "skipped": 2,
+  "flaky": 0,
+  "expectedFailures": 0,
+  "builtAt": "2026-12-03T23:04:48.756Z"
+}
