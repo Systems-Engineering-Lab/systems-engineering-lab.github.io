@@ -1,16 +1,15 @@
 {
-  "runId": "48495857742",
-  "runNumber": 78,
+  "runId": "48775456491",
+  "runNumber": 79,
   "attempt": 1,
-  "commit": "2d9b4c37a8cbbd512369ac2363173ffd39e427d6",
+  "commit": "350b4298e0a45a33b8f30340d72d500892cb9929",
   "repository": "Systems-Engineering-Lab/selab-lite",
   "state": "Failed",
-  "hasResults": true,
-  "expected": 44,
-  "unexpected": 48,
-  "skipped": 2,
+  "hasResults": false,
+  "expected": 0,
+  "unexpected": 0,
+  "skipped": 0,
   "flaky": 0,
   "expectedFailures": 0,
-  "builtAt": "2026-12-10T07:54:15.640Z",
-  "testStartedAt": "2026-12-10T07:28:59.237Z"
+  "builtAt": "2026-12-11T11:44:56.792Z"
 }
